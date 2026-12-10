@@ -4,7 +4,7 @@ project:
   title:        Workshop_day2
   author:       Sabbir
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  2;1 MUX
+  description:  2:1 MUX
   language:     "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
